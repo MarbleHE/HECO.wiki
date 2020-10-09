@@ -2,8 +2,8 @@
   * [Examples](Parser/Examples.md)
 * [AST Types](AstTypes.md)
 * Visitors
-  * [TypeCheckingVisitor](Visitors/TypeCheckingVisitor.md)
-  * [SecretBranchingVisitor](Visitors/SecretBranchingVisitor.md)
-  * [ControlFlowGraphVisitor](Visitors/ControlFlowGraphVisitor.md)
-  * [RuntimeVisitor](Visitors/RuntimeVisitor.md)
+  * [TypeChecking](Visitors/TypeCheckingVisitor.md)
+  * [SecretBranching](Visitors/SecretBranchingVisitor.md)
+  * [ControlFlowGraph](Visitors/ControlFlowGraphVisitor.md)
+  * [Runtime](Visitors/RuntimeVisitor.md)
   * [Vectorizer](Visitors/Vectorizer.md)
