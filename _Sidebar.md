@@ -1,7 +1,7 @@
 * [Parser](Parser/Parser.md)
   * [Examples](Parser/Examples.md)
 * [AST Types](AstTypes.md)
-* Visitors
+* [Visitors](Visitors/Overview.md)
   * [TypeChecking](Visitors/TypeCheckingVisitor.md)
   * [SecretBranching](Visitors/SecretBranchingVisitor.md)
   * [ControlFlowGraph](Visitors/ControlFlowGraphVisitor.md)
